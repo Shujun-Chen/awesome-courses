@@ -1,3 +1,8 @@
+## 维护者立场声明（关于本 fork / Note on this fork）
+
+本仓库为第三方开源项目的 fork，上游原始代码与既有授权条款保持不变（版权归原作者及上游协议所有），本声明**不替换上游 `LICENSE`**。
+维护者本人反对 Anthropic 限制外部 AI 研究的政策，立场支持 **MIT + NO CLAUDE（`MITNC-1.0`）** 倡议。
+
 # Awesome CS Courses [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
 
